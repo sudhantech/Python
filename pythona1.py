@@ -1,0 +1,2 @@
+print("Introduction of python ")
+print("python is a high level , Interpreted, general purpose programming language, It is easy to learn, read, and write. program python is used to develop websites, software application ,automation tools, and AI/ML applications.")
